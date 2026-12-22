@@ -1,0 +1,186 @@
+{
+  "version": 1,
+  "activeGroupId": "mxyy93lh-i5ydecl",
+  "groups": [
+    {
+      "id": "mxyy93lh-i5ydecl",
+      "name": "Murree Trip",
+      "currency": "PKR",
+      "demo": false,
+      "participants": [
+        {
+          "id": "mxyy93ol-z4epuww",
+          "name": "Saad"
+        },
+        {
+          "id": "mxyy93rc-2fqg0te",
+          "name": "Awais"
+        },
+        {
+          "id": "mxyy93v3-rotx4hh",
+          "name": "Musa"
+        },
+        {
+          "id": "mxyy93yr-qvf9gyh",
+          "name": "Bilal"
+        },
+        {
+          "id": "mxyy942y-c52pqoi",
+          "name": "Yusuf"
+        },
+        {
+          "id": "mxyy948h-4zq6onv",
+          "name": "Ibrahim"
+        }
+      ],
+      "expenses": [
+        {
+          "id": "mxyy94rv-0udokyt",
+          "title": "Hotel booking (2 nights)",
+          "amountCents": 1200000,
+          "category": "Accommodation",
+          "payerId": "mxyy93ol-z4epuww",
+          "participantIds": [
+            "mxyy93ol-z4epuww",
+            "mxyy93rc-2fqg0te",
+            "mxyy93v3-rotx4hh",
+            "mxyy93yr-qvf9gyh",
+            "mxyy942y-c52pqoi",
+            "mxyy948h-4zq6onv"
+          ],
+          "date": "2026-12-19",
+          "createdAt": 1797958810219,
+          "splitMethod": "equal",
+          "updatedAt": 1797958814991
+        },
+        {
+          "id": "mxyy951c-sdbufi6",
+          "title": "Fuel & tolls",
+          "amountCents": 350050,
+          "category": "Transport",
+          "payerId": "mxyy93v3-rotx4hh",
+          "participantIds": [
+            "mxyy93ol-z4epuww",
+            "mxyy93v3-rotx4hh",
+            "mxyy93yr-qvf9gyh",
+            "mxyy942y-c52pqoi",
+            "mxyy948h-4zq6onv"
+          ],
+          "date": "2026-12-19",
+          "createdAt": 1797958810560,
+          "splitMethod": "equal"
+        },
+        {
+          "id": "mxyy95pa-n13fvn2",
+          "title": "Restaurant dinner",
+          "amountCents": 500000,
+          "category": "Food",
+          "payerId": "mxyy93rc-2fqg0te",
+          "participantIds": [
+            "mxyy93ol-z4epuww",
+            "mxyy93rc-2fqg0te",
+            "mxyy93v3-rotx4hh",
+            "mxyy93yr-qvf9gyh",
+            "mxyy942y-c52pqoi"
+          ],
+          "date": "2026-12-20",
+          "createdAt": 1797958811422,
+          "splitMethod": "custom",
+          "shares": [
+            {
+              "participantId": "mxyy93ol-z4epuww",
+              "cents": 200000
+            },
+            {
+              "participantId": "mxyy93rc-2fqg0te",
+              "cents": 50000
+            },
+            {
+              "participantId": "mxyy93v3-rotx4hh",
+              "cents": 80000
+            },
+            {
+              "participantId": "mxyy93yr-qvf9gyh",
+              "cents": 70000
+            },
+            {
+              "participantId": "mxyy942y-c52pqoi",
+              "cents": 100000
+            }
+          ],
+          "updatedAt": 1797958814794
+        },
+        {
+          "id": "mxyy963m-h5dzjk4",
+          "title": "Cable car tickets",
+          "amountCents": 180000,
+          "category": "Entertainment",
+          "payerId": "mxyy948h-4zq6onv",
+          "participantIds": [
+            "mxyy93ol-z4epuww",
+            "mxyy93rc-2fqg0te",
+            "mxyy93v3-rotx4hh"
+          ],
+          "date": "2026-12-21",
+          "createdAt": 1797958811938,
+          "splitMethod": "equal"
+        },
+        {
+          "id": "mxyy96k9-phqojyi",
+          "title": "Groceries",
+          "amountCents": 234575,
+          "category": "Food",
+          "payerId": "mxyy942y-c52pqoi",
+          "participantIds": [
+            "mxyy93v3-rotx4hh",
+            "mxyy93yr-qvf9gyh",
+            "mxyy942y-c52pqoi",
+            "mxyy948h-4zq6onv"
+          ],
+          "date": "2026-12-21",
+          "createdAt": 1797958812537,
+          "splitMethod": "custom",
+          "shares": [
+            {
+              "participantId": "mxyy93v3-rotx4hh",
+              "cents": 50000
+            },
+            {
+              "participantId": "mxyy93yr-qvf9gyh",
+              "cents": 70000
+            },
+            {
+              "participantId": "mxyy942y-c52pqoi",
+              "cents": 64575
+            },
+            {
+              "participantId": "mxyy948h-4zq6onv",
+              "cents": 50000
+            }
+          ]
+        },
+        {
+          "id": "mxyy996a-ktleppd",
+          "title": "Parking",
+          "amountCents": 30000,
+          "category": "Food",
+          "payerId": "mxyy93ol-z4epuww",
+          "participantIds": [
+            "mxyy93ol-z4epuww",
+            "mxyy93rc-2fqg0te",
+            "mxyy93v3-rotx4hh",
+            "mxyy93yr-qvf9gyh",
+            "mxyy942y-c52pqoi",
+            "mxyy948h-4zq6onv"
+          ],
+          "date": "2026-12-22",
+          "createdAt": 1797958815923,
+          "splitMethod": "equal"
+        }
+      ],
+      "settlements": [],
+      "myMemberId": "mxyy93ol-z4epuww",
+      "lastPayerId": "mxyy93ol-z4epuww"
+    }
+  ]
+}

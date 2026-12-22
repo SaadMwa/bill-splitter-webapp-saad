@@ -1,52 +1,48 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Fair Share - Expense Splitter</title>
-  <link rel="stylesheet" href="style.css" />
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10111b">
+  <title>FairShare — Shared expenses, made simple</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-  <div class="container">
-    <header>
-      <h1>💸 Fair Share</h1>
-      <p>Split expenses fairly with friends & family</p>
-      
-    </header>
-
-
-    <section class="card">
-      <h2>Add Participants</h2>
-      <div class="input-group">
-        <input type="text" id="participantName" placeholder="Enter name..." />
-        <button id="addParticipant">Add</button>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Main navigation">
+      <a class="brand" href="#overview" aria-label="FairShare overview"><span class="brand-mark">f<span>.</span></span><span>fairshare</span></a>
+      <div class="workspace-label">WORKSPACE</div>
+      <nav class="side-nav" id="sideNav">
+        <button class="nav-item active" data-page="overview"><span class="nav-icon">◫</span>Overview</button>
+        <button class="nav-item" data-page="groups"><span class="nav-icon">◉</span>Groups</button>
+        <button class="nav-item" data-page="expenses"><span class="nav-icon">▤</span>Expenses</button>
+        <button class="nav-item" data-page="balances"><span class="nav-icon">↕</span>Balances</button>
+        <button class="nav-item" data-page="settlements"><span class="nav-icon">✓</span>Settlements</button>
+        <button class="nav-item" data-page="history"><span class="nav-icon">◷</span>History</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="storage-note"><span class="status-dot"></span><div><strong>Saved on this device</strong><small>Your data stays in this browser</small></div></div>
+        <div class="data-tools"><span class="workspace-label">YOUR DATA</span><button class="reset-link" data-action="export-backup">⭳ &nbsp;Back up data</button><button class="reset-link" data-action="import-backup">⭱ &nbsp;Restore backup</button><button class="reset-link" id="resetDemo">↺ &nbsp;Reload sample data</button><input type="file" id="importFile" accept="application/json,.json" hidden></div>
+        <div class="profile"><div class="avatar avatar-purple">FS</div><div><strong>FairShare</strong><small>Personal workspace</small></div><span class="profile-more">•••</span></div>
       </div>
-      <ul id="participantsList"></ul>
-    </section>
-
-    
-    <section class="card">
-      <h2>Add Expense</h2>
-      <div class="input-group">
-        <input type="text" id="expenseDesc" placeholder="Expense description (e.g. Pizza)" />
-        <input type="number" id="expenseAmount" placeholder="Amount" />
-        <select id="payerSelect">
-          <option value="">Who paid?</option>
-        </select>
-        <button id="addExpense">Add Expense</button>
-      </div>
-      <ul id="expensesList"></ul>
-    </section>
-
-    
-    <section class="card result-card">
-      <h2>Settlement</h2>
-      <button id="calculate">Calculate Balances</button>
-      <div id="results"></div>
-    </section>
+    </aside>
+    <div class="sidebar-scrim" id="sidebarScrim"></div>
+    <main class="main-content">
+      <header class="topbar">
+        <div class="topbar-left"><button class="mobile-menu icon-button" id="menuToggle" aria-label="Open navigation">☰</button><div class="breadcrumbs"><span>Workspace</span><b>/</b><strong id="breadcrumbTitle">Overview</strong></div></div>
+        <div class="topbar-actions"><label class="group-picker"><span>Current group</span><select id="groupSelect" aria-label="Current group"></select><span class="select-caret">⌄</span></label><button class="button button-primary" id="quickAdd"><span>＋</span> Add expense</button></div>
+      </header>
+      <section class="page-wrap">
+        <div id="pageContent" aria-live="polite"></div>
+      </section>
+      <footer class="app-footer"><span>FairShare <span class="footer-dot">·</span> Shared simply</span><span>Stored locally on this device</span></footer>
+    </main>
   </div>
-
-  <script src="Script.js"></script>
+  <div class="modal-layer" id="modalLayer" aria-hidden="true"></div>
+  <div class="toast-region" id="toastRegion" aria-live="polite" aria-atomic="true"></div>
+  <script src="js/app.js" defer></script>
 </body>
 </html>
